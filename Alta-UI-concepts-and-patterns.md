@@ -11,8 +11,12 @@ This page will feature some important notes about concepts and design patterns o
 
 [Source](http://www.oracle.com/webfolder/ux/middleware/alta/patterns/HomePage.html)
 
-> It is important that each view has an identifying title.
+> It is important that each view has an identifying title.  
 
 > When personalization is not supported, then providing the user with the ability to enact a preference within a session is not recommended.
 
 [Source](http://www.oracle.com/webfolder/ux/middleware/alta/patterns/Dashboard.html)
+
+> In legacy Fusion UI design, tree navigation is used frequently – particularly in administrative products. Although the UI tree component is nearly ubiquitous, highly useful, and extremely familiar to users, it is essentially unavailable for mobile UIs (i.e., tablet, phone). What is more appropriate is something akin to **hierarchical linked lists**.
+
+[Source](http://www.oracle.com/webfolder/ux/middleware/alta/patterns/PrimaryNavigation.html)
