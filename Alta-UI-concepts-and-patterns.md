@@ -10,3 +10,9 @@ This page will feature some important notes about concepts and design patterns o
 > A user role with a broad scope and set of privileges but with high priority tasks frequently performed (e.g., approve expenses) is best served with a page that supports decision making but also presents those high frequency tasks of up most priority.
 
 [Source](http://www.oracle.com/webfolder/ux/middleware/alta/patterns/HomePage.html)
+
+> It is important that each view has an identifying title.
+
+> When personalization is not supported, then providing the user with the ability to enact a preference within a session is not recommended.
+
+[Source](http://www.oracle.com/webfolder/ux/middleware/alta/patterns/Dashboard.html)
